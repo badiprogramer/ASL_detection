@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual env
+venv/
+.env/
+
+# VS Code
+.vscode/
+
+# Debug images
+debug_images/
